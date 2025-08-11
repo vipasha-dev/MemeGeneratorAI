@@ -1,6 +1,3 @@
-# MemeGeneratorAI
-A Flask-based web application that generates custom memes using AI. Input a situation, and get a humorous AI-generated image in your preferred style (cartoon, etc.) using Hugging Face API or local Stable Diffusion model.
-
 # MemeGenerat## ✨ Features
 
 - 🌐 Web-based interface for meme generation
@@ -78,9 +75,6 @@ MemeGeneratorAI/
 ├── backend.py      # Backend logic for AI generation
 ├── config.py       # Configuration settings
 ├── requirements.txt # Project dependencies
-├── static/
-│   ├── script.js   # Frontend JavaScript
-│   └── style.css   # CSS styling
 ```
 
 ## 🤝 Contributing
